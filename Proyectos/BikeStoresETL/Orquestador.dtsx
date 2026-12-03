@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="5"
-  DTS:VersionGUID="{31E73661-0223-42F5-9713-A00B17441D13}">
+  DTS:VersionBuild="8"
+  DTS:VersionGUID="{3550F22E-5260-4D66-8141-7D1387CEF998}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -248,6 +248,17 @@
           DTS:To="Package\EXTRACT\Stores" />
       </DTS:PrecedenceConstraints>
     </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\TRANSFORM"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Contenedor de secuencias"
+      DTS:DTSID="{4EEB8BFB-5650-4E94-A5E5-51038A32A369}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="TRANSFORM">
+      <DTS:Variables />
+      <DTS:Executables />
+    </DTS:Executable>
   </DTS:Executables>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
 <!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
@@ -271,8 +282,32 @@
           TopLeft="205,16" />
         <NodeLayout
           Size="129,42"
+          Id="Package\EXTRACT\Customers"
+          TopLeft="768.5,20.5" />
+        <NodeLayout
+          Size="129,42"
+          Id="Package\EXTRACT\Order Items"
+          TopLeft="579.5,124.5" />
+        <NodeLayout
+          Size="129,42"
+          Id="Package\EXTRACT\Orders"
+          TopLeft="766.5,123.5" />
+        <NodeLayout
+          Size="129,42"
           Id="Package\EXTRACT\Products"
           TopLeft="391.5,18.5" />
+        <NodeLayout
+          Size="106,42"
+          Id="Package\EXTRACT\Staffs"
+          TopLeft="405.5,124.5" />
+        <NodeLayout
+          Size="129,42"
+          Id="Package\EXTRACT\Stocks"
+          TopLeft="580.5,18.5" />
+        <NodeLayout
+          Size="120,42"
+          Id="Package\EXTRACT\Stores"
+          TopLeft="214.5,120.5" />
         <EdgeLayout
           Id="Package\EXTRACT.PrecedenceConstraints[Restricción]"
           TopLeft="146.5,37.25">
@@ -317,10 +352,6 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="129,42"
-          Id="Package\EXTRACT\Stocks"
-          TopLeft="580.5,18.5" />
         <EdgeLayout
           Id="Package\EXTRACT.PrecedenceConstraints[Restricción 2]"
           TopLeft="520.5,39.5">
@@ -343,10 +374,6 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="129,42"
-          Id="Package\EXTRACT\Customers"
-          TopLeft="768.5,20.5" />
         <EdgeLayout
           Id="Package\EXTRACT.PrecedenceConstraints[Restricción 3]"
           TopLeft="709.5,40.5">
@@ -369,10 +396,6 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="129,42"
-          Id="Package\EXTRACT\Orders"
-          TopLeft="766.5,123.5" />
         <EdgeLayout
           Id="Package\EXTRACT.PrecedenceConstraints[Restricción 4]"
           TopLeft="832,62.5">
@@ -395,14 +418,6 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="129,42"
-          Id="Package\EXTRACT\Order Items"
-          TopLeft="579.5,124.5" />
-        <NodeLayout
-          Size="106,42"
-          Id="Package\EXTRACT\Staffs"
-          TopLeft="405.5,124.5" />
         <EdgeLayout
           Id="Package\EXTRACT.PrecedenceConstraints[Restricción 5]"
           TopLeft="766.5,145">
@@ -447,10 +462,6 @@
             <EdgeLabelCollection />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <NodeLayout
-          Size="120,42"
-          Id="Package\EXTRACT\Stores"
-          TopLeft="214.5,120.5" />
         <EdgeLayout
           Id="Package\EXTRACT.PrecedenceConstraints[Restricción 7]"
           TopLeft="405.5,143.5">
@@ -480,6 +491,20 @@
           Size="915,215"
           Id="Package\EXTRACT"
           TopLeft="28.5,35.5" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="918,85"
+          Size="918,128"
+          Id="Package\TRANSFORM"
+          TopLeft="27.5,288.5" />
+        <AnnotationLayout
+          Text="Instituto Tecnológico de Costa Rica&#xD;&#xA;Ingeniería en Computación&#xD;&#xA;IC4302 - Bases de Datos II&#xD;&#xA;Proyecto #3&#xD;&#xA;&#xD;&#xA;Estudiantes:&#xD;&#xA;- Jordan Javier Lacayo Salazar&#xD;&#xA;- Antony Roberto Campbell Ortega&#xD;&#xA;&#xD;&#xA;Profesor: Cristian Paz Campos Agüero&#xD;&#xA;Grupo: 60&#xD;&#xA;II Semestre&#xD;&#xA;2026&#xD;&#xA;"
+          ParentId="Package"
+          FontInfo="{assembly:Null}"
+          Size="228,247"
+          Id="58bc1352-569e-4d31-9430-72ad18193d4a"
+          TopLeft="988,106" />
       </GraphLayout>
     </LayoutInfo>
   </Package>

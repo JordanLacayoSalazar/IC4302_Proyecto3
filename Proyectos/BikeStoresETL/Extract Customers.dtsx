@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Extract Customers"
   DTS:PackageType="5"
-  DTS:VersionBuild="4"
-  DTS:VersionGUID="{A56510F5-7E56-4459-8AE6-E3D109614BB9}">
+  DTS:VersionBuild="6"
+  DTS:VersionGUID="{A58C5F11-B02D-488D-89EB-7425DD527134}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -37,7 +37,7 @@
     <DTS:Executable
       DTS:refId="Package\Data Flow Task"
       DTS:CreationName="Microsoft.Pipeline"
-      DTS:Description="Data Flow Task"
+      DTS:Description="Extraer datos seleccionados de la tabla original de BikeStores y colocarlos en el stage."
       DTS:DTSID="{6be8e7cc-5d5f-44d0-b362-80aef801658f}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
@@ -569,25 +569,25 @@
         <NodeLayout
           Size="143,42"
           Id="Package\Data Flow Task\Colocar datos"
-          TopLeft="297.5,35.5" />
+          TopLeft="299.5,46.5" />
         <NodeLayout
           Size="142,42"
           Id="Package\Data Flow Task\Extraer datos"
           TopLeft="79.5,41.5" />
         <EdgeLayout
           Id="Package\Data Flow Task.Paths[OLE DB Source Output]"
-          TopLeft="221.5,59.5">
+          TopLeft="221.5,65">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="76,0"
+              EndConnector="78,0"
               Start="0,0"
-              End="68.5,0">
+              End="70.5,0">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="68.5,0" />
+                    End="70.5,0" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>

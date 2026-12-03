@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="4"
-  DTS:VersionGUID="{4C940CB8-D83B-4365-A131-C96C400B6E08}">
+  DTS:VersionBuild="5"
+  DTS:VersionGUID="{2C8F2C69-5F96-4D1C-ADFE-85005FB1B052}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -37,7 +37,7 @@
     <DTS:Executable
       DTS:refId="Package\Data Flow Task"
       DTS:CreationName="Microsoft.Pipeline"
-      DTS:Description="Data Flow Task"
+      DTS:Description="Extraer datos seleccionados de la tabla original de BikeStores y colocarlos en el stage."
       DTS:DTSID="{ec3daf12-ae4f-40a8-ad77-94a2014dfe9a}"
       DTS:ExecutableType="Microsoft.Pipeline"
       DTS:LocaleID="-1"
