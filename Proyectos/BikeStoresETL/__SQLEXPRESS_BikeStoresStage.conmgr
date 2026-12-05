@@ -7,6 +7,6 @@
     <DTS:ConnectionManager
       DTS:ConnectRetryCount="1"
       DTS:ConnectRetryInterval="5"
-      DTS:ConnectionString="Data Source=.\SQLEXPRESS;User ID=;Initial Catalog=BikeStoresStage;Provider=MSOLEDBSQL19.1;Persist Security Info=False;Integrated Security=SSPI;Initial File Name=;Trust Server Certificate=True;Server SPN=;Authentication=;Access Token=;Host Name In Certificate=;Server Certificate=;Application Name=SSIS-Package1-{B92C3FAD-23F5-4405-9E8C-A4233BD82EBA}.\SQLEXPRESS.BikeStoresStage;Auto Translate=False;" />
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=BikeStoresStage;Provider=MSOLEDBSQL19.1;Persist Security Info=False;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Package1-{B92C3FAD-23F5-4405-9E8C-A4233BD82EBA}.\SQLEXPRESS.BikeStoresStage;Trust Server Certificate=True;" />
   </DTS:ObjectData>
 </DTS:ConnectionManager>

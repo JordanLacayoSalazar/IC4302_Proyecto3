@@ -69,3 +69,22 @@ GO
 
 -- Tabla de hechos de inventario (stocks).
 -- NOTA TEMPORAL: falta crear esta tabla
+
+CREATE TABLE dbo.FactInventory ( -- creacion de la tabla, att: TonyBitArt
+    InventoryKey INT IDENTITY(1,1) PRIMARY KEY,
+    StoreKey INT NOT NULL,
+    ProductKey INT NOT NULL,
+    Quantity INT NOT NULL,
+
+    CONSTRAINT FK_FactInventory_DimStore
+        FOREIGN KEY (StoreKey)
+        REFERENCES dbo.DimStore(StoreKey),
+
+    CONSTRAINT FK_FactInventory_DimProduct
+        FOREIGN KEY (ProductKey)
+        REFERENCES dbo.DimProduct(ProductKey),
+
+    CONSTRAINT UQ_FactInventory_StoreProduct
+        UNIQUE (StoreKey, ProductKey)
+);
+GO

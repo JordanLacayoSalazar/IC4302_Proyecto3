@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="8"
-  DTS:VersionGUID="{3550F22E-5260-4D66-8141-7D1387CEF998}">
+  DTS:VersionBuild="13"
+  DTS:VersionGUID="{177D7147-36EC-463A-93BE-0D993A285744}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -249,6 +249,52 @@
       </DTS:PrecedenceConstraints>
     </DTS:Executable>
     <DTS:Executable
+      DTS:refId="Package\LOAD"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Sequence Container"
+      DTS:DTSID="{9C417DA2-0DC3-4F63-8AFC-5D4BF5412F8E}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="LOAD">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\LOAD\FactInentory"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{D75C1DF6-753A-47B9-8E6C-B5E7C84F4D9B}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="FactInentory"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Load FactInventory.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\LOAD\FactSales"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{CE6411FA-5893-4231-ACD1-1B358320B90B}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="FactSales"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Load FactSales.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+    </DTS:Executable>
+    <DTS:Executable
       DTS:refId="Package\TRANSFORM"
       DTS:CreationName="STOCK:SEQUENCE"
       DTS:Description="Contenedor de secuencias"
@@ -257,16 +303,120 @@
       DTS:LocaleID="-1"
       DTS:ObjectName="TRANSFORM">
       <DTS:Variables />
-      <DTS:Executables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\TRANSFORM\Customers"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{A8E459EF-55EB-44F2-9A7E-DD4B625B89B2}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Customers"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Transform Customers.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\TRANSFORM\Orders"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{5641CA0B-D7AD-478D-B5EF-E4C1752C9909}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Orders"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Transform Orders.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\TRANSFORM\Products"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{6284F003-F959-4A18-BB6E-BBB83AB8F8BE}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Products"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Transform Products.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\TRANSFORM\Staffs"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{0BBC38EE-A87C-45A4-A1A2-2172AB3F1A86}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Staffs"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Transform Staffs.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\TRANSFORM\Stores"
+          DTS:CreationName="Microsoft.ExecutePackageTask"
+          DTS:Description="Execute Package Task"
+          DTS:DTSID="{30605F3D-F63C-4CF3-AAA1-E79439E0BA51}"
+          DTS:ExecutableType="Microsoft.ExecutePackageTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Stores"
+          DTS:TaskContact="Microsoft Corporation; Microsoft SQL Server; Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <ExecutePackageTask>
+              <UseProjectReference>True</UseProjectReference>
+              <PackageName>Transform Stores.dtsx</PackageName>
+            </ExecutePackageTask>
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
     </DTS:Executable>
   </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{14D213D4-0CED-4FED-A991-EFA79861AA0D}"
+      DTS:From="Package\EXTRACT"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\TRANSFORM" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint 1]"
+      DTS:CreationName=""
+      DTS:DTSID="{1511BF83-A332-480E-A80A-A6256B2B1C21}"
+      DTS:From="Package\TRANSFORM"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint 1"
+      DTS:To="Package\LOAD" />
+  </DTS:PrecedenceConstraints>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
-<!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
-<!--Si edita manualmente esta sección y comete un error, puede eliminarlo. -->
-<!--El paquete podrá cargarse normalmente, pero se perderá la información de diseño anterior y el diseñador reorganizará los elementos automáticamente en la superficie de diseño.-->
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
 <Objects
   Version="8">
-  <!--Cada uno de los nodos siguientes contiene propiedades que no afectan al comportamiento en tiempo de ejecución.-->
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
   <Package
     design-time-name="Package">
     <LayoutInfo>
@@ -277,23 +427,23 @@
           Id="Package\EXTRACT\Brands"
           TopLeft="16.5,16.5" />
         <NodeLayout
-          Size="129,42"
+          Size="129.333333333334,42"
           Id="Package\EXTRACT\Categories"
           TopLeft="205,16" />
         <NodeLayout
-          Size="129,42"
+          Size="129.333333333334,42"
           Id="Package\EXTRACT\Customers"
           TopLeft="768.5,20.5" />
         <NodeLayout
-          Size="129,42"
+          Size="129.333333333334,42"
           Id="Package\EXTRACT\Order Items"
           TopLeft="579.5,124.5" />
         <NodeLayout
-          Size="129,42"
+          Size="129.333333333334,42"
           Id="Package\EXTRACT\Orders"
           TopLeft="766.5,123.5" />
         <NodeLayout
-          Size="129,42"
+          Size="129.333333333334,42"
           Id="Package\EXTRACT\Products"
           TopLeft="391.5,18.5" />
         <NodeLayout
@@ -301,7 +451,7 @@
           Id="Package\EXTRACT\Staffs"
           TopLeft="405.5,124.5" />
         <NodeLayout
-          Size="129,42"
+          Size="129.333333333334,42"
           Id="Package\EXTRACT\Stocks"
           TopLeft="580.5,18.5" />
         <NodeLayout
@@ -487,24 +637,115 @@
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="915,172"
-          Size="915,215"
+          PanelSize="914.666666666667,172"
+          Size="914.666666666667,214.666666666667"
           Id="Package\EXTRACT"
-          TopLeft="28.5,35.5" />
+          TopLeft="28.5,34.8500000309944" />
+        <NodeLayout
+          Size="129.333333333334,42.6666666666667"
+          Id="Package\TRANSFORM\Customers"
+          TopLeft="35.8333305393657,17.5833139618245" />
+        <NodeLayout
+          Size="106.666666666667,42.6666666666667"
+          Id="Package\TRANSFORM\Staffs"
+          TopLeft="207.708322855954,17.5833139618244" />
+        <NodeLayout
+          Size="120,42.6666666666667"
+          Id="Package\TRANSFORM\Products"
+          TopLeft="358.333316122493,23.4333136828752" />
+        <NodeLayout
+          Size="109.333333333334,42.6666666666667"
+          Id="Package\TRANSFORM\Stores"
+          TopLeft="527.708308550841,27.3333134969089" />
+        <NodeLayout
+          Size="110.666666666667,42.6666666666667"
+          Id="Package\TRANSFORM\Orders"
+          TopLeft="674.583301985017,22.2166484729453" />
         <ContainerLayout
           HeaderHeight="43"
           IsExpanded="True"
-          PanelSize="918,85"
-          Size="918,128"
+          PanelSize="918,133.333333333334"
+          Size="918,176.666666666667"
           Id="Package\TRANSFORM"
-          TopLeft="27.5,288.5" />
+          TopLeft="26.8750000279397,345.699997272491" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="485.854166680636,249.516666697661">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,96.1833305748299"
+              Start="0,0"
+              End="0,88.6833305748299">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,88.6833305748299" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
         <AnnotationLayout
-          Text="Instituto Tecnológico de Costa Rica&#xD;&#xA;Ingeniería en Computación&#xD;&#xA;IC4302 - Bases de Datos II&#xD;&#xA;Proyecto #3&#xD;&#xA;&#xD;&#xA;Estudiantes:&#xD;&#xA;- Jordan Javier Lacayo Salazar&#xD;&#xA;- Antony Roberto Campbell Ortega&#xD;&#xA;&#xD;&#xA;Profesor: Cristian Paz Campos Agüero&#xD;&#xA;Grupo: 60&#xD;&#xA;II Semestre&#xD;&#xA;2026&#xD;&#xA;"
+          Text="Instituto Tecnológico de Costa Rica&#xA;Ingeniería en Computación&#xA;IC4302 - Bases de Datos II&#xA;Proyecto #3&#xA;&#xA;Estudiantes:&#xA;- Jordan Javier Lacayo Salazar&#xA;- Antony Roberto Campbell Ortega&#xA;&#xA;Profesor: Cristian Paz Campos Agüero&#xA;Grupo: 60&#xA;II Semestre&#xA;2026&#xA;"
           ParentId="Package"
           FontInfo="{assembly:Null}"
-          Size="228,247"
+          Size="228,247.333333333334"
           Id="58bc1352-569e-4d31-9430-72ad18193d4a"
           TopLeft="988,106" />
+        <NodeLayout
+          Size="124,42.6666666666667"
+          Id="Package\LOAD\FactSales"
+          TopLeft="47.4999804422264,26.437468889357" />
+        <NodeLayout
+          Size="139.333333333334,42.6666666666667"
+          Id="Package\LOAD\FactInentory"
+          TopLeft="226.083305673054,33.458301951489" />
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="412.666666666667,229.333333333334"
+          Size="412.666666666667,272.666666666667"
+          Id="Package\LOAD"
+          TopLeft="392.343732460868,582.237472236754" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint 1]"
+          TopLeft="485.87500002794,522.366663939158">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="112.802065766262,59.870808297596"
+              Start="0,0"
+              End="112.802065766262,52.370808297596">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,25.935404148798" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,25.935404148798"
+                    Point2="0,29.935404148798"
+                    Point3="4,29.935404148798" />
+                  <mssgle:LineSegment
+                    End="108.802065766262,29.935404148798" />
+                  <mssgle:CubicBezierSegment
+                    Point1="108.802065766262,29.935404148798"
+                    Point2="112.802065766262,29.935404148798"
+                    Point3="112.802065766262,33.935404148798" />
+                  <mssgle:LineSegment
+                    End="112.802065766262,52.370808297596" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
       </GraphLayout>
     </LayoutInfo>
   </Package>
