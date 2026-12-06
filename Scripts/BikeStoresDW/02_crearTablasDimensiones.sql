@@ -1,5 +1,7 @@
--- Se utilizará el esquema estrella (Star Schema), donde la tabla de hechos se encuentra en el centro y las dimensiones a su alrededor.
--- Este esquema se visualiza en las columnas de la tabla de hechos, que contiene las claves foráneas que hacen referencia a las dimensiones.
+-- Ejecutar solo una vez.
+
+-- Se utilizará el esquema galaxia, donde las tablas de hechos se encuentra en el centro y las dimensiones a su alrededor.
+-- Este esquema se visualiza en las columnas de las tablas de hechos, que contiene las claves foráneas que hacen referencia a las dimensiones.
 
 USE BikeStoresDW;
 GO
@@ -23,7 +25,7 @@ GO
 CREATE TABLE dbo.DimCustomer ( /* Dimensión SCD2 */
     CustomerKey INT IDENTITY(1,1) PRIMARY KEY,
     CustomerID INT NOT NULL,
-    FullName VARCHAR(511) NOT NULL, -- El largo es de 511 porque se concatenan el nombre y apellido del cliente + el espacio entre ellos.
+    FullName VARCHAR(511) NOT NULL, -- SCD1. El largo es de 511 porque se concatenan el nombre y apellido del cliente + el espacio entre ellos.
     City VARCHAR(50) NULL,  -- SCD2: Se mantienen las versiones de la columna City para ver cuánto vendió cada ciudad a lo largo del tiempo.
     State VARCHAR(25) NULL, -- SCD2: Se mantienen las versiones de la columna State para ver cuánto vendió cada estado a lo largo del tiempo.
                             -- P. ej: Si fuera SCD1 y un cliente de Nueva York se muda a California, sus compras anteriores se asociarían a California, lo cual no es correcto.
@@ -65,22 +67,6 @@ CREATE TABLE dbo.DimOrder ( /* Dimensión SCD1 */
 GO
 
 -- Dimensión especial para las fechas, que se puede usar en otras dimensiones y en la tabla de hechos.
-
-/*
-NOTA TEMPORAL: ver Dimdate_-_Create.sql (archivo del profesor) para ver cómo crear la tabla DimDate correctamente.
-CREATE TABLE dbo.DimDate ( /* Dimensión SCD1 */
-    DateKey INT PRIMARY KEY,
-    FullDate DATE NOT NULL UNIQUE,
-    DayNumber TINYINT NOT NULL,
-    DayName VARCHAR(15) NOT NULL,
-    MonthNumber TINYINT NOT NULL,
-    MonthName VARCHAR(15) NOT NULL,
-    QuarterNumber TINYINT NOT NULL,
-    YearNumber SMALLINT NOT NULL
-);
-GO
-*/
-
 CREATE TABLE [dbo].[DimDate] ( /* Dimensión SCD1 */
     [DateKey] INT primary key, 
     [Date] DATETIME,

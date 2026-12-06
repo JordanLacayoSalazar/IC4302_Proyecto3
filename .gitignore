@@ -1,11 +1,11 @@
-# Visual Studio
+# Caché, preferencias locales, configuraciones del entorno y estado del editor.
 .vs/
+
+# Configuraciones o preferencias específicas del usuario para un proyecto SSIS en Visual Studio.
 *.user
+
+# Almacena las preferencias personales del usuario de una solución de Visual Studio.
 *.suo
 
-# Archivos de compilación
-[Bb]in/
+# Archivos temporales e intermedios utilizados durante la compilación.
 [Oo]bj/
-
-# Artefactos de SSIS
-*.ispac

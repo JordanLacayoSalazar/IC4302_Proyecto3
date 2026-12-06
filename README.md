@@ -11,6 +11,10 @@
 
 <br>
 
+**Importante:** Antes de abrir los proyectos de Visual Studio, se deben ejecutar todos los scripts SQL (en la carpeta Scripts) en la instancia de SQL Server.
+
+<br>
+
 ## Objetivos alcanzados
 
 

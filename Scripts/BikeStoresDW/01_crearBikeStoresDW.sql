@@ -6,6 +6,3 @@ BEGIN
     CREATE DATABASE BikeStoresDW;
 END;
 GO
-
-USE BikeStoresDW;
-GO

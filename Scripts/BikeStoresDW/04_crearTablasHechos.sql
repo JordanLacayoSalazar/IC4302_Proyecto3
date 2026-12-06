@@ -1,3 +1,5 @@
+-- Ejecutar solo una vez.
+
 USE BikeStoresDW;
 GO
 
@@ -68,9 +70,7 @@ CREATE TABLE dbo.FactSales (
 GO
 
 -- Tabla de hechos de inventario (stocks).
--- NOTA TEMPORAL: falta crear esta tabla
-
-CREATE TABLE dbo.FactInventory ( -- creacion de la tabla, att: TonyBitArt
+CREATE TABLE dbo.FactInventory (
     InventoryKey INT IDENTITY(1,1) PRIMARY KEY,
     StoreKey INT NOT NULL,
     ProductKey INT NOT NULL,

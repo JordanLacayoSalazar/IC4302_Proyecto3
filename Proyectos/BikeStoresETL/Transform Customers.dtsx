@@ -11,8 +11,8 @@
   DTS:LocaleID="5130"
   DTS:ObjectName="Package1"
   DTS:PackageType="5"
-  DTS:VersionBuild="12"
-  DTS:VersionGUID="{92972793-BD03-4BE2-A404-84393FEEBFDB}">
+  DTS:VersionBuild="13"
+  DTS:VersionGUID="{4E4EA1A9-93D0-4C6A-A632-3FB92CF2FCA1}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:Variables />
@@ -1388,19 +1388,19 @@
     </DTS:Executable>
   </DTS:Executables>
   <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
-<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
-<!--If you manually edit this section and make a mistake, you can delete it. -->
-<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<!--Esta sección CDATA contiene la información de diseño del paquete. Esta sección incluye información como, por ejemplo, las coordenadas (x,y), el ancho y el alto.-->
+<!--Si edita manualmente esta sección y comete un error, puede eliminarlo. -->
+<!--El paquete podrá cargarse normalmente, pero se perderá la información de diseño anterior y el diseñador reorganizará los elementos automáticamente en la superficie de diseño.-->
 <Objects
   Version="8">
-  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <!--Cada uno de los nodos siguientes contiene propiedades que no afectan al comportamiento en tiempo de ejecución.-->
   <Package
     design-time-name="Package">
     <LayoutInfo>
       <GraphLayout
         Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
         <NodeLayout
-          Size="150.666666666667,42"
+          Size="151,42"
           Id="Package\Data Flow Task"
           TopLeft="238.5,78.5" />
       </GraphLayout>
@@ -1412,39 +1412,39 @@
       <GraphLayout
         Capacity="32" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
         <NodeLayout
-          Size="172,42.6666666666667"
+          Size="172,43"
           Id="Package\Data Flow Task\Extraer datos Stage"
           TopLeft="146.833333333333,5.5" />
         <NodeLayout
-          Size="164,42.6666666666667"
+          Size="164,43"
           Id="Package\Data Flow Task\Derived Column 1"
           TopLeft="7.83333333333337,312.166666666667" />
         <NodeLayout
-          Size="164,42.6666666666667"
+          Size="164,43"
           Id="Package\Data Flow Task\Insert Destination"
           TopLeft="150.833333333333,722.833333333333" />
         <NodeLayout
-          Size="166.666666666667,42.6666666666667"
+          Size="167,43"
           Id="Package\Data Flow Task\OLE DB Command"
           TopLeft="5.50000000000004,414.833333333333" />
         <NodeLayout
-          Size="164,42.6666666666667"
+          Size="164,43"
           Id="Package\Data Flow Task\Derived Column 2"
           TopLeft="150.833333333333,620.166666666667" />
         <NodeLayout
-          Size="176,42.6666666666667"
+          Size="176,43"
           Id="Package\Data Flow Task\OLE DB Command 1"
           TopLeft="293.833333333333,312.166666666667" />
         <NodeLayout
-          Size="209.333333333334,42"
+          Size="209,42"
           Id="Package\Data Flow Task\Slowly Changing Dimension"
           TopLeft="128.166666666667,210.166666666667" />
         <NodeLayout
-          Size="154.666666666667,42.6666666666667"
+          Size="155,43"
           Id="Package\Data Flow Task\Derived Column"
           TopLeft="155.5,107.5" />
         <NodeLayout
-          Size="121.333333333334,42.6666666666667"
+          Size="121,43"
           Id="Package\Data Flow Task\Union All"
           TopLeft="172.166666666667,517.5" />
         <EdgeLayout
@@ -1699,13 +1699,6 @@
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
-        <AnnotationLayout
-          Text="---&gt; NOTA TEMPORAL: Este componente NO está listo"
-          ParentId="Package\Data Flow Task"
-          FontInfo="{assembly:Null}"
-          Size="318,40"
-          Id="79f93eb5-27f7-4e86-bd52-e1edbc5da116"
-          TopLeft="339.583334953835,211.31669112126" />
       </GraphLayout>
     </LayoutInfo>
   </TaskHost>

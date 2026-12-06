@@ -1,4 +1,4 @@
--- Solo se ejecuta una vez.
+-- Ejecutar solo una vez.
 
 USE BikeStoresStage;
 GO
