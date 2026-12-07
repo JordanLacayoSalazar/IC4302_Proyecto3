@@ -15,4 +15,4 @@ Contiene los scripts para crear el Data Warehouse de BikeStores, destinado al an
 
 <br>
 
-Seguidamente, la carpeta **Despliegue** contiene los scripts para desplegar el paquete `BikeStoresETL` en el catálogo de Integration Services (SSISDB) y configurar un Job de SQL Server Agent que ejecute el proceso ETL. Ejecútelos después de crear las bases de datos y siguiendo las instrucciones del archivo README.md de la carpeta Despliegue.
+Seguidamente, la carpeta **Despliegue** contiene los scripts para desplegar el paquete `BikeStoresETL` en el catálogo de Integration Services (SSISDB), configurar un Job de SQL Server Agent que ejecute el proceso ETL y desplegar el cubo en SQL Server Analysis Services (SSAS). Ejecútelos después de crear las bases de datos y siguiendo las instrucciones del archivo README.md de la carpeta Despliegue.

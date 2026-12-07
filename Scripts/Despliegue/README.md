@@ -1,5 +1,7 @@
 # Despliegue
 
+Estos scripts permiten el despliegue del paquete ETL y del cubo en SQL Server.
+
 **Importante:** Antes de ejecutar los scripts de esta carpeta, realice lo siguiente:
 
 `01_crearCarpetaSSIS.sql`
@@ -34,3 +36,16 @@ En la ruta de acceso, elija la carpeta BikeStores creada anteriormente (la ruta 
 Se presiona "Next" y después "Implementar". Verifique en el Explorador de objetos de SSMS que exista BikeStoresETL en la carpeta Proyectos, dentro de la carpeta BikeStores recién creada.
 
 Además, se debe verificar que el agente de SQL Server esté habilitado y en ejecución. Para ello, en SSMS, en el Explorador de objetos, se debe hacer clic derecho sobre "SQL Server Agent" y seleccionar "Start" (Iniciar).
+
+<br>
+
+
+`05_permisosSSAS.sql`
+
+Para realizar el despliegue del cubo multidimensional en SQL Server Analysis Services (SSAS), es necesario que la cuenta de servicio de Analysis Services disponga de permisos de lectura sobre el Data Warehouse BikeStoresDW, permitiendo el acceso a los datos durante el procesamiento del cubo.
+
+Este script crea un Login asociado a dicha cuenta de servicio, su correspondiente usuario en la base de datos y lo agrega al rol fijo db_datareader, otorgándole los permisos de lectura necesarios.
+
+El script debe ejecutarse después de crear el Data Warehouse y antes de desplegar el cubo desde Visual Studio mediante la opción "Implementar solución".
+
+*Nota: La cuenta de servicio especificada en el script debe modificarse según el nombre de la instancia de Analysis Services de cada equipo.*
